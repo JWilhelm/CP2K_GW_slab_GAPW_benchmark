@@ -18,20 +18,20 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-30 09:36:29.037
-                                           /94_auto_ri_all_electron/gapw_slab/G0
-                                           W0/3x3_GAPW_gslab_1.5
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-30 11:28:26.712
+                                           /100_pr7550_gpw_gapw/runs/final/G0W0_
+                                           3x3_GAPW_1.5
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
- CP2K| source code revision number:                                    62e18c267
+ CP2K| source code revision number:                                      85e80a1
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-30 08:58:16
+ CP2K| Program compiled at                                   2026-12-30 11:19:13
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
- CP2K|                        ll_electron/runtime_gapw_slab/cp2k.psmp
- CP2K|                        ll_electron/runtime_autori_gslab/data
+ CP2K|                        pw_gapw/runtime_round3/cp2k.psmp
+ CP2K|                        pw_gapw/runtime_round3/data
  CP2K| Input file name                                                   run.inp
 
  GLOBAL| Force Environment number                                              1
@@ -57,18 +57,18 @@
  GLOBAL| Number of distributed systems (nodes)                                 1
  GLOBAL| Number of threads for this process                                    2
  GLOBAL| This output is from process                                           0
- GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                       256M
+ GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
  GLOBAL| CPU model name                          AMD EPYC 7763 64-Core Processor
 
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal            263881368     263881368     263881368     263881368
- MEMORY| MemFree             214700748     214700748     214700748     214700748
+ MEMORY| MemTotal            263881360     263881360     263881360     263881360
+ MEMORY| MemFree             242523552     242523552     242531616     242530608
  MEMORY| Buffers                     0             0             0             0
- MEMORY| Cached                4417864       4417864       4417864       4417864
- MEMORY| Slab                  1052700       1052700       1052700       1052700
- MEMORY| SReclaimable           207820        207820        207820        207820
- MEMORY| MemLikelyFree       214666120     214666120     214666120     214666120
+ MEMORY| Cached                7623420       7623420       7623420       7623420
+ MEMORY| Slab                  2651744       2651744       2651744       2651744
+ MEMORY| SReclaimable           891176        891176        891176        891176
+ MEMORY| MemLikelyFree       245392660     245392660     245400724     245399716
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -934,28 +934,28 @@
 
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
-     1 NoMix/Diag. 0.20E+00    1.8     0.99328296      -801.2593990537 -8.01E+02
-     2 Broy./Diag. 0.20E+00    3.1     0.22093762      -817.6299103844 -1.64E+01
-     3 Broy./Diag. 0.20E+00    3.1     0.11729308      -805.7262179884  1.19E+01
-     4 Broy./Diag. 0.20E+00    3.1     0.05134045      -799.5600402432  6.17E+00
-     5 Broy./Diag. 0.20E+00    3.1     0.06149446      -800.3642644688 -8.04E-01
-     6 Broy./Diag. 0.20E+00    3.1     0.01840334      -797.7572442049  2.61E+00
-     7 Broy./Diag. 0.20E+00    3.1     0.00363881      -798.6890370932 -9.32E-01
+     1 NoMix/Diag. 0.20E+00    1.9     0.99328296      -801.2593990537 -8.01E+02
+     2 Broy./Diag. 0.20E+00    3.2     0.22093762      -817.6299103844 -1.64E+01
+     3 Broy./Diag. 0.20E+00    3.2     0.11729308      -805.7262179884  1.19E+01
+     4 Broy./Diag. 0.20E+00    3.2     0.05134045      -799.5600402432  6.17E+00
+     5 Broy./Diag. 0.20E+00    3.2     0.06149446      -800.3642644688 -8.04E-01
+     6 Broy./Diag. 0.20E+00    3.2     0.01840334      -797.7572442049  2.61E+00
+     7 Broy./Diag. 0.20E+00    3.2     0.00363881      -798.6890370932 -9.32E-01
      8 Broy./Diag. 0.20E+00    3.2     0.00158275      -798.5959018356  9.31E-02
-     9 Broy./Diag. 0.20E+00    3.1     0.00035209      -798.7063646605 -1.10E-01
-    10 Broy./Diag. 0.20E+00    3.1     0.00041121      -798.7333844205 -2.70E-02
-    11 Broy./Diag. 0.20E+00    3.1     0.00044604      -798.7435569562 -1.02E-02
-    12 Broy./Diag. 0.20E+00    3.1     0.00028667      -798.7198074976  2.37E-02
+     9 Broy./Diag. 0.20E+00    3.2     0.00035209      -798.7063646605 -1.10E-01
+    10 Broy./Diag. 0.20E+00    3.2     0.00041121      -798.7333844205 -2.70E-02
+    11 Broy./Diag. 0.20E+00    3.2     0.00044604      -798.7435569562 -1.02E-02
+    12 Broy./Diag. 0.20E+00    3.2     0.00028667      -798.7198074976  2.37E-02
     13 Broy./Diag. 0.20E+00    3.2     0.00015913      -798.7166218281  3.19E-03
-    14 Broy./Diag. 0.20E+00    3.1     0.00002726      -798.7161572855  4.65E-04
+    14 Broy./Diag. 0.20E+00    3.2     0.00002726      -798.7161572855  4.65E-04
     15 Broy./Diag. 0.20E+00    3.2     0.00000449      -798.7161142075  4.31E-05
-    16 Broy./Diag. 0.20E+00    3.1     0.00000253      -798.7161057865  8.42E-06
+    16 Broy./Diag. 0.20E+00    3.2     0.00000253      -798.7161057865  8.42E-06
     17 Broy./Diag. 0.20E+00    3.2     0.00000284      -798.7159304448  1.75E-04
     18 Broy./Diag. 0.20E+00    3.2     0.00000065      -798.7159392626 -8.82E-06
     19 Broy./Diag. 0.20E+00    3.2     0.00000209      -798.7160239180 -8.47E-05
     20 Broy./Diag. 0.20E+00    3.2     0.00000018      -798.7160891097 -6.52E-05
-    21 Broy./Diag. 0.20E+00    3.1     0.00000016      -798.7160722309  1.69E-05
-    22 Broy./Diag. 0.20E+00    3.1     0.00000005      -798.7160636437  8.59E-06
+    21 Broy./Diag. 0.20E+00    3.2     0.00000016      -798.7160722309  1.69E-05
+    22 Broy./Diag. 0.20E+00    3.2     0.00000005      -798.7160636437  8.59E-06
 
   *** SCF run converged in    22 steps ***
 
@@ -969,14 +969,14 @@
 
   Overlap energy of the core charge distribution:               0.00000000003252
   Self energy of the core charge distribution:              -1592.47664512350116
-  Core Hamiltonian energy:                                    359.13442430527260
-  Hartree energy:                                             546.58544014890208
-  Exchange-correlation energy:                               -111.95928297443733
+  Core Hamiltonian energy:                                    359.13442430527300
+  Hartree energy:                                             546.58544014890140
+  Exchange-correlation energy:                               -111.95928297443754
 
   GAPW| Exc from hard and soft atomic rho1:                     0.00000000000000
   GAPW| local Eh = 1 center integrals:                          0.00000000000000
 
-  Total energy:                                              -798.71606364373122
+  Total energy:                                              -798.71606364373167
 
  !-----------------------------------------------------------------------------!
                      Mulliken Population Analysis
@@ -1009,7 +1009,7 @@
       25     Mo       1         14.442869                             -0.442869
       26     S        2          5.778566                              0.221434
       27     S        2          5.778566                              0.221434
- # Total charge                            234.000000                 -0.000000
+ # Total charge                            234.000000                  0.000000
 
  !-----------------------------------------------------------------------------!
 
@@ -1072,7 +1072,7 @@
  Input: Analytic continuation                                         NEVANLINNA
  Input: Filter threshold for sparse tensor operations                    1.0E-08
  Input: Apply Hedin shift                                                      F
- Detected: Available memory per MPI process                              21.2 GB
+ Detected: Available memory per MPI process                              22.4 GB
  
  Input: RI-RS Tikhonov regularization                                   1.00E-08
  Input: GW flavour                                                          G0W0
@@ -1111,7 +1111,7 @@
  Number of Padé parameters for analytic continuation:                         16
  
  Γ-only RI-RS GW memory estimate per MPI process:
-   Available memory per process (system)                                25.63 GB
+   Available memory per process (system)                                27.47 GB
    W step, dense n_RI x n_RI and n_AO x n_AO matrices                    0.02 GB
    Self-energy and quasiparticle step (dense)                            0.02 GB
    Γ-point correction: maps and response (dense)                         0.01 GB
@@ -1153,7 +1153,7 @@
  
  Total grid points used for RI-RS:                                          3276
  
- RI-RS grid optimization completed,                      Execution time    6.7 s
+ RI-RS grid optimization completed,                      Execution time    8.4 s
  
  Percentage of non-zero matrix elements in ϕ_μ(r_l)                     100.00 %
  
@@ -1165,28 +1165,28 @@
  
  Z_lP fit domain (operation count all points/spheres  4.28E-01)          SPHERES
  RI-RS fitting memory estimate per MPI process:
-   Available memory per process (system)                                25.57 GB
+   Available memory per process (system)                                27.45 GB
    Required for Z_lP fit (D_ll'+phi+RHS, single-rank bound)              0.12 GB
    Largest fitting-grid number of grid points:                              3276
    Largest dense D_ll' matrix:                                           0.09 GB
  
- Computed Z_lP (MPI rank 0) for atom          1 /  1,    Execution time   17.4 s
+ Computed Z_lP (MPI rank 0) for atom          1 /  1,    Execution time   19.3 s
  Z_lP: atoms fitted (one per translation orbit)                                3
  Z_lP: atoms copied from their translated orbit atom                          24
- Computed Z_lP (all MPI ranks) for all atoms,            Execution time   82.0 s
+ Computed Z_lP (all MPI ranks) for all atoms,            Execution time   96.3 s
 
- Z_lP fit: slowest MPI rank 4 took 2.8 times the mean rank time
+ Z_lP fit: slowest MPI rank 4 took 2.9 times the mean rank time
 
- Built RI-RS representation,                             Execution time   89.2 s
+ Built RI-RS representation,                             Execution time  105.3 s
  
  RI-RS memory estimate per MPI process:
-   Available memory per process (system)                                25.88 GB
+   Available memory per process (system)                                27.50 GB
    Required for Z_lP (dense upper bound; actual is sparser)              0.00 GB
  
  Memory per MPI process after computing Z_lP:
- Available memory per MPI process                                        25.9 GB
+ Available memory per MPI process                                        27.5 GB
  Used memory per MPI process                                              0.7 GB
- Used memory of the node per MPI process                                  7.9 GB
+ Used memory of the node per MPI process                                  6.3 GB
  Estimated peak of the run per MPI process                               0.82 GB
    (dense, in use after Z_lP, panels)                     0.03     0.70     0.09
  
@@ -1227,10 +1227,10 @@
  Computed χ(iτ,k=0) for time point           29 / 30,    Execution time    0.0 s
  Computed χ(iτ,k=0) for time point           30 / 30,    Execution time    0.0 s
  
- Computed Γ-point head for Σ^c (2D slab, AO basis),      Execution time   18.5 s
- Computed W(iτ),                                         Execution time    0.6 s
+ Computed Γ-point head for Σ^c (2D slab, AO basis),      Execution time   13.3 s
+ Computed W(iτ),                                         Execution time    0.5 s
  
- Computed Σ^x(k=0),                                      Execution time    1.1 s
+ Computed Σ^x(k=0),                                      Execution time    1.0 s
  
  Percentage of non-zero matrix elements in Σ^c(iτ) for time point 1     100.00 %
  Percentage of non-zero matrix elements in Σ^c(-iτ) for time point 1    100.00 %
@@ -1274,7 +1274,7 @@
    Multi-solution levels (m)                                   0 / 936     0.0 %
    Padé fallback of the full-frequency fit                   558 / 936    59.6 %
 
- *** WARNING in bandstructure/post_scf_bandstructure_utils.F:3446 :: G0W0  ***
+ *** WARNING in bandstructure/post_scf_bandstructure_utils.F:3462 :: G0W0  ***
  *** reorders the occupied levels: the SCF valence band maximum (SCF HOMO) ***
  *** is level 117 at k-point 1, whereas the G0W0 valence band maximum      ***
  *** (G0W0 HOMO) is level 115 at k-point 1. The SCF and G0W0 band edges    ***
@@ -1308,10 +1308,10 @@
  
  G0W0+SOC valence band maximum (eV):                                      -5.429
  G0W0+SOC conduction band minimum (eV):                                   -3.562
- G0W0+SOC indirect band gap (eV):                                          1.866
- G0W0+SOC direct band gap (eV):                                            1.866
+ G0W0+SOC indirect band gap (eV):                                          1.867
+ G0W0+SOC direct band gap (eV):                                            1.867
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -798.716063643731218
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -798.716063643731673
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -1457,7 +1457,7 @@
  marketing flops                     3.245825E+12
  -------------------------------------------------------------------------------
  # multiplications                            577
- max memory usage/rank               2.133754E+09
+ max memory usage/rank               1.867297E+09
  # max total images/rank                        2
  # max 3D layers                                1
  # MPI messages exchanged                   23080
@@ -1487,7 +1487,7 @@
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Bcast              129                     12.
  MP_Allreduce         2734                     36.
- MP_Alltoall          4460                 111981.
+ MP_Alltoall          4453                 112041.
  MP_ISend             9532                 628877.
  MP_IRecv             9136                 628572.
  -------------------------------------------------------------------------------
@@ -1498,12 +1498,12 @@
  -                                                                             -
  -------------------------------------------------------------------------------
  LP    KERNEL             BACKEND                              COUNT     PERCENT
- 5     integrate general  CPU                                 683748      26.41%
- 5     collocate general  CPU                                 604854      23.36%
- 6     integrate general  CPU                                 383526      14.81%
- 6     collocate general  CPU                                 339273      13.10%
- 4     integrate general  CPU                                 306540      11.84%
- 4     collocate general  CPU                                 271170      10.47%
+ 5     collocate general  CPU                                 604854      24.88%
+ 5     integrate general  CPU                                 604854      24.88%
+ 6     collocate general  CPU                                 339273      13.96%
+ 6     integrate general  CPU                                 339273      13.96%
+ 4     collocate general  CPU                                 271170      11.16%
+ 4     integrate general  CPU                                 271170      11.16%
  0     collocate general  CPU                                     54       0.00%
  0     integrate general  CPU                                     27       0.00%
  -------------------------------------------------------------------------------
@@ -1514,40 +1514,40 @@
  -------------------------------------------------------------------------------
  ROUTINE                          CALLS           SELF TIME          TOTAL TIME
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
- library                            898     0.000     0.000     3.992     4.316
- 2d_local                           441     0.003     0.003     2.387     2.737
- 1d_local                           441     0.002     0.003     1.598     1.650
- 2d_l_bw_o_216_135_17               155     1.075     1.486     1.075     1.486
- 2d_l_fw_o_216_135_17               139     1.006     1.200     1.006     1.200
- 1d_l_bw_o_135_3645                 155     0.849     0.883     0.849     0.883
- 1d_l_fw_o_135_3645                 139     0.730     0.751     0.730     0.751
- 2d_l_bw_o_120_75_9                  26     0.014     0.032     0.014     0.032
- 2d_l_fw_o_120_75_9                  23     0.010     0.017     0.010     0.017
- 2d_l_bw_o_72_45_6                   26     0.004     0.008     0.004     0.008
- register_2d_local                    8     0.000     0.000     0.006     0.007
- 1d_l_bw_o_75_1128                   26     0.001     0.007     0.001     0.007
- 1d_l_fw_o_75_1128                   23     0.001     0.006     0.001     0.006
- 2d_l_fw_o_72_45_6                   23     0.002     0.003     0.002     0.003
- 1d_l_fw_o_45_406                    23     0.001     0.002     0.001     0.002
- 2d_l_bw_o_40_25_3                   26     0.001     0.002     0.001     0.002
- 1d_l_bw_o_45_406                    26     0.001     0.002     0.001     0.002
+ library                            874     0.000     0.000     4.307     4.427
+ 2d_local                           429     0.002     0.003     2.703     2.842
+ 1d_local                           429     0.002     0.003     1.598     1.633
+ 2d_l_bw_o_216_135_17               155     1.264     1.555     1.264     1.555
+ 2d_l_fw_o_216_135_17               136     1.054     1.236     1.054     1.236
+ 1d_l_bw_o_135_3645                 155     0.846     0.882     0.846     0.882
+ 1d_l_fw_o_135_3645                 136     0.724     0.735     0.724     0.735
+ 2d_l_bw_o_120_75_9                  23     0.018     0.029     0.018     0.029
+ 2d_l_fw_o_120_75_9                  23     0.013     0.023     0.013     0.023
+ 1d_l_fw_o_75_1128                   23     0.001     0.010     0.001     0.010
+ 1d_l_bw_o_75_1128                   23     0.001     0.009     0.001     0.009
+ 2d_l_bw_o_72_45_6                   23     0.005     0.008     0.005     0.008
+ register_2d_local                    8     0.000     0.000     0.005     0.006
+ 2d_l_fw_o_72_45_6                   23     0.003     0.005     0.003     0.005
+ 1d_l_fw_o_45_406                    23     0.001     0.003     0.001     0.003
+ 1d_l_bw_o_45_406                    23     0.001     0.002     0.001     0.002
+ 2d_l_bw_o_40_25_3                   23     0.001     0.002     0.001     0.002
  register_2d_l_fw_o_216_135_17        1     0.001     0.001     0.001     0.001
  register_2d_l_fw_o_120_75_9          1     0.001     0.001     0.001     0.001
- register_2d_l_bw_o_40_25_3           1     0.001     0.001     0.001     0.001
- register_2d_l_bw_o_120_75_9          1     0.001     0.001     0.001     0.001
  register_2d_l_bw_o_216_135_17        1     0.001     0.001     0.001     0.001
+ register_2d_l_bw_o_120_75_9          1     0.001     0.001     0.001     0.001
+ register_2d_l_bw_o_40_25_3           1     0.001     0.001     0.001     0.001
+ 2d_l_fw_o_40_25_3                   23     0.001     0.001     0.001     0.001
  register_1d_local                    8     0.000     0.000     0.001     0.001
- register_2d_l_fw_o_40_25_3           1     0.001     0.001     0.001     0.001
- register_2d_l_fw_o_72_45_6           1     0.000     0.001     0.000     0.001
- 2d_l_fw_o_40_25_3                   23     0.000     0.001     0.000     0.001
+ register_2d_l_fw_o_40_25_3           1     0.000     0.001     0.000     0.001
+ 1d_l_fw_o_25_127                    23     0.000     0.001     0.000     0.001
+ register_2d_l_fw_o_72_45_6           1     0.000     0.000     0.000     0.000
+ 1d_l_bw_o_25_127                    23     0.000     0.000     0.000     0.000
  register_2d_l_bw_o_72_45_6           1     0.000     0.000     0.000     0.000
- 1d_l_bw_o_25_127                    26     0.000     0.000     0.000     0.000
- 1d_l_fw_o_25_127                    23     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_135_3645          1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_135_3645          1     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_75_1128           1     0.000     0.000     0.000     0.000
- register_1d_l_fw_o_45_406            1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_75_1128           1     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_45_406            1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_45_406            1     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_25_127            1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_25_127            1     0.000     0.000     0.000     0.000
@@ -1562,7 +1562,7 @@
  Host                                                  7          67          67
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                                 733
+ MEMORY| Estimated peak process memory [MiB]                                 721
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -1573,12 +1573,12 @@
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Group               10
  MP_Bcast              167                 244792.
- MP_Allreduce         4393                  18620.
+ MP_Allreduce         4389                  18635.
  MP_Sync                32
- MP_Alltoall           541                8961469.
+ MP_Alltoall           523                9156712.
  MP_SendRecv           863                1725226.
- MP_ISendRecv          896                1733465.
- MP_Wait               936
+ MP_ISendRecv          812                1786756.
+ MP_Wait               852
  MP_comm_split          14
  MP_ISend               62                1049745.
  MP_IRecv               62                1038373.
@@ -1705,329 +1705,330 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.023    0.024  204.225  204.225
- qs_energies                          1  2.0    0.009    0.009  203.851  203.866
- qs_energies_properties               1  3.0    0.000    0.000  132.420  132.435
- post_scf_bandstructure               1  4.0    0.000    0.000  132.420  132.435
- run_gw                               1  5.0    0.000    0.000  131.399  131.413
- gw_calc_ri_rs_Gamma                  1  6.0    0.000    0.000  122.401  122.415
- gamma_only_setup                     1  7.0    0.000    0.000   89.178   89.178
- build_ri_rs_grid_and_Z_lP_gamm       1  8.0    0.000    0.000   89.175   89.175
- compute_Z_lP_gamma                   1  9.0    0.001    0.002   82.019   82.019
- copy_Z_lP_to_images                  1 10.0    0.015    0.027   52.772   81.996
- mp_max_iv                            2 10.0   52.736   81.961   52.736   81.961
- compute_d_lp                         1 10.0   25.815   79.302   26.628   81.205
- scf_env_do_scf                       1  3.0    0.000    0.001   69.033   69.033
- scf_env_do_scf_inner_loop           22  4.0    0.002    0.008   69.033   69.033
- qs_ks_build_kohn_sham_matrix        23  7.0    0.006    0.007   39.778   39.778
- qs_ks_update_qs_env                 22  5.0    0.000    0.000   38.408   38.409
- rebuild_ks_matrix                   22  6.0    0.000    0.000   38.399   38.399
- integrate_v_rspace                  26  8.9    0.001    0.001   30.112   31.049
- qs_rho_update_rho_low               23  5.0    0.000    0.001   28.884   28.885
- calculate_rho_elec                  23  6.0    0.045    0.045   28.880   28.880
- grid_integrate_task_list            26  9.9   26.026   26.989   26.026   26.989
- sum_up_and_integrate                23  8.0    0.000    0.001   25.715   26.190
- grid_collocate_task_list            23  7.0   25.101   25.904   25.101   25.904
- contract_grid_block_batches         61  8.5    0.001    0.001   16.981   17.000
- dbcsr_multiply_generic             577 10.7    0.031    0.037   15.396   15.471
- fft_wrap_pw1pw2                    441  9.7    0.011    0.011   13.325   13.802
- fft_wrap_pw1pw2_250                294 10.8    0.439    0.471   13.032   13.504
- gamma_only_q0_corr_setup             1  7.0    0.000    0.000   13.397   13.399
- compute_Sigma_c_and_QP_energie       1  7.0    0.000    0.000   11.672   11.685
- multiply_cannon                    577 11.7    0.065    0.070   10.976   11.353
- mp_sum_dm                         1640 11.9    2.169   11.172    2.169   11.172
- fft3d_ps                           441 11.7    6.102    6.464   10.562   11.094
- compute_Sigma_c                      1  8.0    0.001    0.001   11.004   11.004
- multiply_cannon_loop               577 12.7    0.031    0.034   10.082   10.679
- q0_corr_build_coulomb_maps           1  8.0    0.001    0.001   10.423   10.424
- q0_corr_coulomb_at_zero              1  9.0    0.000    0.000   10.355   10.356
- multiply_cannon_multrec           2308 13.7    8.478    8.975    8.554    9.047
- qs_vxc_create                       23  8.0    0.001    0.001    8.958    9.042
- xc_vxc_pw_create                    22  9.0    0.145    0.190    8.958    9.042
- create_and_init_bs_env_for_gw        1  6.0    0.002    0.002    8.999    8.999
- sum_ewald_reciprocal                 1 10.0    8.263    8.489    8.263    8.489
- optimize_ri_rs_grid                  1  9.0    0.000    0.000    7.087    7.087
- contract_grid_block_batches_ou      61  9.5    0.002    0.002    7.002    7.077
- optimize_grid_coordinates            1 10.0    0.600    0.858    6.705    6.705
- get_mat_chi_Gamma_tau                1  7.0    0.000    0.001    6.454    6.455
- ri_rs_fit_error_and_grid_gradi     201 11.0    0.024    0.034    4.777    6.236
- q0_corr_ao_form_factors              1  7.0    0.014    0.014    4.668    5.075
- contract_grid_block_batches_A       61  9.5    0.002    0.002    4.903    5.032
- xc_pw_divergence                    22 10.0    0.601    0.611    4.411    4.631
- contract_grid_block_batches_B       61  9.5    0.002    0.003    4.442    4.544
- xc_rho_set_and_dset_create          22 10.0    0.757    0.818    4.261    4.317
- density_rs2pw                       23  7.0    0.001    0.001    3.691    4.286
- potential_pw2rs                     26  9.9    0.003    0.004    3.650    4.057
- mp_alltoall_z22v                   441 13.7    2.690    3.863    2.690    3.863
- yz_to_x                            208 12.5    0.617    0.854    2.528    3.337
- mp_waitall_1                     24016 14.9    2.448    3.229    2.448    3.229
- transfer_pw2rs                     128 10.6    0.001    0.002    2.481    3.007
- ri_rs_fit_error_and_grid_gradi     201 12.0    1.856    2.770    2.070    3.000
- transfer_rs2pw                     117  8.4    0.002    0.003    2.328    2.932
- transfer_pw2rs_250                  50 11.0    1.159    1.262    2.311    2.811
- transfer_rs2pw_250                  48  9.9    0.909    0.930    2.189    2.790
- make_m2s                          1154 11.7    0.014    0.015    2.685    2.767
- make_images                       1154 12.7    0.175    0.254    2.598    2.683
- mp_max_i                           912  3.9    1.281    2.517    1.281    2.517
- ri_rs_fit_error_and_grid_gradi     200 12.0    1.843    2.495    1.843    2.495
- gspace_mixing                       21  5.0    0.041    0.041    2.357    2.357
- prepare_gapw_den                    23  8.0    0.000    0.000    2.179    2.227
- put_rho0_on_grid                    23  9.0    0.043    0.044    2.178    2.226
- q0_corr_tabulate                     1  8.0    0.222    0.225    2.081    2.083
- ri_2c_matrix_gamma                   2  9.0    0.000    0.000    2.044    2.046
- setup_time_and_frequency_minim       1  7.0    0.000    0.000    0.945    1.994
- build_minimax_time_frequency_g       2  8.0    0.000    0.000    0.945    1.994
- fit_l_sq_weights                     6  9.0    0.945    1.994    0.945    1.994
- x_to_yz                            233 12.9    1.137    1.220    1.916    1.994
- RI_2c_integral_mat_core              2 10.0    0.001    0.001    1.970    1.972
- mp_sendrecv_dv                     819 10.4    1.343    1.947    1.343    1.947
- q0_corr_tabulate_remainder_2d        1  9.0    1.735    1.840    1.840    1.841
- integrate_vhg0_rspace               23  8.0    0.001    0.001    1.320    1.841
- build_2c_integrals                   2 11.0    0.493    0.728    1.451    1.766
- build_2c_coulomb_matrix_kp           1 10.0    0.000    0.000    1.640    1.705
- lattice_sum                          1 11.0    0.199    0.245    1.631    1.698
- broyden_mixing                      21  6.0    1.502    1.512    1.514    1.519
- mp_alltoall_d11v                  1507 11.6    0.540    1.483    0.540    1.483
- init_scf_run                         1  3.0    0.000    0.000    1.423    1.423
- compute_v_transl                    81 12.0    1.190    1.237    1.360    1.387
- compute_V_xc                         1  7.0    0.000    0.000    1.383    1.383
- rs_gather_matrices                  26  9.9    0.001    0.001    0.435    1.383
- scf_env_initial_rho_setup            1  4.0    0.001    0.001    1.374    1.374
- get_RI_basis                         1  7.0    0.000    0.000    1.278    1.278
- compute_Minv_Gamma                   1  8.0    0.000    0.000    1.276    1.276
- make_images_data                  1154 13.7    0.015    0.016    1.148    1.201
- hybrid_alltoall_any               1167 14.6    0.306    1.021    1.105    1.177
- compute_d_lp_dgemm                 444 11.0    0.529    1.155    0.529    1.155
- compute_Sigma_x                      1  7.0    0.000    0.000    1.126    1.129
- make_images_pack                  1154 13.7    0.983    1.026    0.989    1.031
- ri_rs_fit_error_and_grid_gradi     201 12.0    0.001    0.001    0.834    1.006
- cholesky_factor_of_ri_rs_fit       201 13.0    0.022    0.046    0.833    1.006
- dbcsr_finalize                    2376 11.9    0.015    0.020    0.891    0.977
- dbcsr_merge_all                   2163 13.0    0.099    0.144    0.866    0.949
- ab_contract                     349226 12.0    0.728    0.944    0.728    0.944
- q0_corr_response                     1  8.0    0.002    0.002    0.893    0.893
- mp_sum_l                          2066 11.6    0.526    0.871    0.526    0.871
- pw_gather_p                        208 11.5    0.738    0.871    0.738    0.871
- pw_scatter_p                       233 11.9    0.803    0.869    0.803    0.869
- multiply_cannon_metrocomm3        2308 13.7    0.006    0.007    0.551    0.866
- build_coulomb_matrix_in_ri_bas       1  8.0    0.000    0.000    0.834    0.837
- eval_bandstructure_properties        1  5.0    0.000    0.002    0.819    0.821
- buffer_matrices_ensure_size       1154 12.7    0.606    0.796    0.606    0.796
- abc_contract_xsmm                 1275 11.0    0.325    0.773    0.325    0.773
- calculate_norms                   3400 13.6    0.695    0.760    0.695    0.760
- cp_cfm_heevd                         7  7.4    0.000    0.000    0.739    0.744
- cp_cfm_heevd_base                    7  8.4    0.739    0.744    0.739    0.744
- cp_fm_gemm                         444 11.1    0.663    0.701    0.663    0.701
- mp_max_d                            47  8.5    0.252    0.701    0.252    0.701
- parallel_gemm_fm_gemm              441 10.1    0.001    0.001    0.659    0.697
- xc_functional_eval                  22 11.0    0.000    0.001    0.680    0.696
- pbe_lda_eval                        22 12.0    0.680    0.695    0.680    0.695
- cholesky_factor_of_ri_rs_fit_d     201 14.0    0.587    0.685    0.587    0.685
- cp_fm_maxabsval                      2 10.0    0.003    0.004    0.231    0.680
- cp_fm_syevd                         27  7.4    0.000    0.000    0.678    0.679
- cp_fm_syevd_base                    27  8.4    0.677    0.678    0.677    0.678
- multiply_cannon_metrocomm4        1731 13.7    0.009    0.009    0.230    0.656
- qs_scf_new_mos                      22  5.0    0.001    0.001    0.642    0.643
- mp_irecv_dv                       4847 15.0    0.218    0.641    0.218    0.641
- qp_energies_from_mo_diag             1  8.0    0.000    0.000    0.606    0.609
- analyt_conti_and_print               2  9.0    0.001    0.004    0.605    0.609
- eigensolver                         22  6.0    0.002    0.002    0.591    0.592
- mp_sum_iv                          631 11.8    0.440    0.588    0.440    0.588
- get_W_MIC                            1  7.0    0.000    0.000    0.575    0.577
- compute_W                            1  8.0    0.000    0.000    0.575    0.577
- copy_dbcsr_to_fm                   227  9.6    0.012    0.016    0.524    0.575
- SOC_ev                               4  6.0    0.002    0.002    0.574    0.574
- scf_post_calculation_gpw             1  3.0    0.000    0.000    0.573    0.573
- write_available_results              1  4.0    0.000    0.000    0.572    0.572
- write_mo_free_results                1  5.0    0.392    0.403    0.572    0.572
- dbcsr_complete_redistribute        463 10.8    0.145    0.157    0.482    0.566
- pw_copy                            239 10.3    0.515    0.559    0.515    0.559
- pw_copy_to_array                   208 11.5    0.505    0.532    0.505    0.532
- continuation_pade                  480 10.9    0.003    0.003    0.506    0.525
- compute_W_MIC_Gamma_real             1  9.0    0.001    0.001    0.517    0.518
- dbcsr_sort_data                   1461 14.9    0.460    0.510    0.460    0.510
- extract_grid_batch                 122  9.5    0.381    0.449    0.417    0.481
- extract_masked_blocks              244 10.4    0.384    0.432    0.426    0.476
- mp_allgatherv_dv                   803 12.5    0.254    0.473    0.254    0.473
- dbcsr_hadamard_product_inplace      91 10.7    0.428    0.460    0.429    0.461
- build_phi_on_sphere                  1 10.0    0.332    0.457    0.332    0.457
- qp_median_over_windows               2 10.0    0.001    0.001    0.449    0.449
- q0_corr_accumulate_response          1  9.0    0.010    0.011    0.437    0.437
- pw_copy_from_array                 233 11.9    0.252    0.427    0.252    0.427
- rs_grid_zero                        48  9.4    0.388    0.423    0.388    0.423
- pw_axpy                            182  8.5    0.380    0.418    0.380    0.418
- select_qp_maxz                     480 11.9    0.402    0.415    0.402    0.415
- cp_dbcsr_sm_fm_multiply             69 10.0    0.001    0.001    0.404    0.406
- dbcsr_data_copy_aa2                943 13.5    0.352    0.393    0.352    0.393
- qs_energies_init_hamiltonians        1  3.0    0.003    0.003    0.384    0.384
- dbcsr_copy                        1126 11.2    0.325    0.366    0.334    0.375
- dbcsr_add_wm_from_matrix           180 11.3    0.061    0.091    0.329    0.355
- pw_poisson_solve                    23  8.0    0.001    0.001    0.353    0.353
- dbcsr_set                          795 11.2    0.001    0.002    0.308    0.349
- dbcsr_zero                         795 12.2    0.307    0.348    0.307    0.348
- cp_dbcsr_sm_fm_multiply_core        69 11.0    0.000    0.000    0.332    0.345
- mp_sum_d                           745  4.4    0.184    0.317    0.184    0.317
- solve_Z_lP_of_cluster                1 10.0    0.002    0.003    0.218    0.316
- solve_D_lp_distributed               1 11.0    0.001    0.001    0.216    0.315
- mp_bcast_dm                          7 11.1    0.264    0.312    0.264    0.312
- mp_isendrecv_dv                    896 12.6    0.163    0.297    0.163    0.297
- pw_zero                            156 10.4    0.269    0.288    0.269    0.288
- build_core_hamiltonian_matrix        1  4.0    0.001    0.002    0.255    0.288
- build_com_mom_nl                     1  7.0    0.033    0.042    0.231    0.284
- dbcsr_fill_wm_from_matrix          180 12.3    0.266    0.278    0.266    0.278
- cp_fm_cholesky_decompose            33  9.9    0.209    0.278    0.209    0.278
- cholesky_factor_of_ri_rs_fit_d     201 14.0    0.223    0.275    0.223    0.275
- parallel_gemm_cfm                   71 10.5    0.000    0.000    0.269    0.273
- generate_auto_ri_basis_periodi       1  7.0    0.002    0.002    0.265    0.273
- parallel_gemm_cfm_gemm              71 11.5    0.000    0.000    0.269    0.273
- cp_cfm_gemm                         71 12.5    0.269    0.273    0.269    0.273
- q0_corr_response_fm                  1  9.0    0.016    0.018    0.272    0.272
- sigma_mo_diag_at_k                  62 10.0    0.002    0.003    0.261    0.262
- factorize_ri_rs_fit_matrix           1 12.0    0.000    0.000    0.186    0.261
- sigma_mo_diag_add                   30  9.0    0.000    0.000    0.253    0.253
- cp_cfm_geeig                         3  7.0    0.000    0.000    0.249    0.252
- build_sap_ints                       1  8.0    0.199    0.249    0.199    0.249
- build_G_ao                         121  8.5    0.001    0.001    0.228    0.249
- compute_AA_optimized_RI_basis        1  8.0    0.007    0.009    0.247    0.248
- dbcsr_add_d                        931 11.0    0.001    0.001    0.228    0.243
- compute_int_3c                       4  9.0    0.140    0.152    0.235    0.243
- dbcsr_add_anytype                  931 12.0    0.162    0.199    0.227    0.242
- qs_init_subsys                       1  2.0    0.012    0.012    0.239    0.239
- fft_wrap_pw1pw2_90                  49 10.6    0.013    0.016    0.212    0.237
- mp_alltoall_i22                    476 11.8    0.141    0.230    0.141    0.230
- transfer_pw2rs_90                   26 11.9    0.066    0.077    0.138    0.226
- build_core_ppnl                      2  6.0    0.190    0.216    0.190    0.216
- qs_env_setup                         1  3.0    0.000    0.001    0.209    0.210
- mp_allgather_i34                   577 12.7    0.156    0.210    0.156    0.210
- qs_env_rebuild_pw_env                2  3.5    0.000    0.000    0.208    0.209
- pw_env_rebuild                       1  5.0    0.003    0.004    0.208    0.209
- build_overlap_matrix_low             3  7.0    0.174    0.206    0.177    0.206
- q0_corr_ao_head_sigma               30  9.0    0.013    0.020    0.201    0.202
- select_ri_rs_grid_by_cholesky        1 10.0    0.000    0.000    0.197    0.197
- select_cholesky_grid_iatom           1 11.0    0.000    0.000    0.166    0.196
- pw_nn_compose_r                     22 11.0    0.086    0.102    0.126    0.187
- build_cluster_3c_int                 1 10.0    0.075    0.120    0.185    0.185
- dbcsr_special_finalize            1731 13.7    0.005    0.006    0.165    0.185
- G_occ_vir                          121  9.5    0.003    0.004    0.156    0.179
- mp_sum_dm3                           4  9.5    0.136    0.177    0.136    0.177
- q0_corr_finite_q_head_2d             1  9.0    0.001    0.001    0.172    0.172
- select_cholesky_grid_points          1 12.0    0.121    0.159    0.144    0.172
- dbcsr_merge_single_wm             1016 14.5    0.029    0.059    0.144    0.164
- make_images_sizes                 1154 13.7    0.001    0.002    0.103    0.162
- mp_alltoall_i44                   1154 14.7    0.101    0.161    0.101    0.161
- build_berry_moment_matrix            3 10.0    0.000    0.000    0.123    0.157
- build_exp_ikr_matrix                 3 11.0    0.123    0.157    0.123    0.157
- q0_corr_fm_times_rep              1577 11.0    0.094    0.109    0.156    0.156
- q0_corr_body_cg                     30 10.0    0.003    0.003    0.154    0.154
- qs_env_update_s_mstruct              1  4.0    0.001    0.001    0.124    0.148
- dbcsr_scale_anytype               1030 12.8    0.103    0.137    0.105    0.138
- soc                                  1  5.0    0.000    0.000    0.138    0.138
- V_SOC_xyz_from_pseudopotential       1  6.0    0.000    0.000    0.136    0.136
- calculate_rho_core                   1  5.0    0.003    0.004    0.113    0.136
- setup_AO_and_RI_basis_set            1  7.0    0.000    0.000    0.129    0.132
- create_auto_ri_reference_pool        1  8.0    0.002    0.002    0.129    0.132
- build_core_ppl                       1  5.0    0.102    0.131    0.102    0.131
- copy_fm_to_dbcsr                   265  9.6    0.001    0.001    0.127    0.130
- mp_sum_i                             5  7.0    0.084    0.128    0.084    0.128
- transfer_rs2pw_90                   23  9.0    0.061    0.073    0.110    0.125
- compute_max_radius                   1  6.0    0.122    0.125    0.122    0.125
- dbcsr_to_fm_plan_create              8  8.0    0.024    0.035    0.073    0.120
- cp_fm_copy_general                   8 11.0    0.000    0.000    0.110    0.119
- build_ri_rs_fit_matrix               1 13.0    0.010    0.022    0.068    0.114
- dbcsr_iterator_stop               6932 13.0    0.057    0.110    0.060    0.114
- auto_ri_contract_ri_matrix           3 10.0    0.022    0.024    0.107    0.109
- build_ri_rs_fit_matrix_dgemm         6 14.0    0.058    0.107    0.058    0.107
- pw_scale                            89  9.5    0.085    0.106    0.085    0.106
- mp_alltoall_i                       10  9.4    0.053    0.104    0.053    0.104
- pw_multiply_with                    23  9.0    0.099    0.102    0.099    0.102
- build_lin_mom_matrix                 1  7.0    0.060    0.100    0.060    0.100
- abc_contract                        40 10.0    0.094    0.100    0.094    0.100
- calculate_hirshfeld_normalizat       1  6.0    0.043    0.060    0.096    0.097
- dbcsr_weighted_sum_to_fm            30 10.0    0.001    0.001    0.094    0.095
- multiply_cannon_multrec_finali     577 14.7    0.002    0.002    0.075    0.094
- dbcsr_mm_multrec_finalize          577 15.7    0.009    0.010    0.074    0.092
- nevanlinna_create                   60 11.0    0.083    0.086    0.089    0.092
- cp_fm_cholesky_restore              66  7.0    0.085    0.088    0.085    0.088
- mp_sendrecv_dm2                     44 12.0    0.041    0.088    0.041    0.088
- cp_fm_triangular_multiply           30 10.0    0.077    0.083    0.077    0.083
- mp_sum_dv                         1988 12.3    0.063    0.080    0.063    0.080
- mixing_init                          1  5.0    0.080    0.080    0.080    0.080
- cp_fm_start_copy_general             8 12.0    0.038    0.043    0.070    0.080
- pw_grid_create_extended              4  6.0    0.003    0.003    0.079    0.080
- multrec_filtering                  425 16.6    0.062    0.080    0.062    0.080
- cp_fm_syrk                          32 10.0    0.077    0.079    0.077    0.079
- nevanlinna_create_windows           60 11.0    0.074    0.078    0.074    0.078
- pw_integral_ab_c1d_c1d_gs           23  9.0    0.055    0.061    0.063    0.075
- pw_grid_setup_internal               4  7.0    0.003    0.003    0.074    0.074
- hirshfeld_integration                1  6.0    0.024    0.034    0.072    0.073
- create_qs_kind_set                   1  2.0    0.000    0.000    0.072    0.072
- read_qs_kind                         2  3.0    0.033    0.035    0.072    0.072
- dbcsr_desymmetrize_deep             13  9.5    0.015    0.016    0.053    0.069
- dbcsr_create_new                  7397 12.7    0.039    0.054    0.054    0.069
- dbcsr_make_images_dense            282 12.8    0.002    0.002    0.061    0.069
- build_ao_values_on_grid_dbcsr        1  9.0    0.056    0.068    0.056    0.068
- lattice_sum_R_to_k                   8 12.0    0.049    0.068    0.049    0.068
- dbcsr_make_dense_low               492 13.8    0.003    0.003    0.058    0.066
- fft_wrap_pw1pw2_30                  49 10.6    0.003    0.003    0.056    0.066
- solve_AA_eigenproblem_periodic       4  9.0    0.031    0.053    0.039    0.066
- Vh_1c_gg_integrals                  23  8.0    0.000    0.000    0.031    0.064
- collect_used_col_blocks             92  9.7    0.002    0.002    0.033    0.064
- create_and_init_bs_env               1  5.0    0.000    0.000    0.063    0.063
- make_dense_data                    492 14.8    0.051    0.059    0.054    0.062
- compute_coulomb_factor_Gamma         1  9.0    0.000    0.000    0.058    0.060
- sigma_mo_diag_setup                  1  8.0    0.000    0.000    0.060    0.060
- pw_grid_sort                         4  8.0    0.038    0.039    0.055    0.057
- copy_dbcsr_to_fm_bc                198 11.1    0.049    0.056    0.050    0.057
- cp_fm_cholesky_solve                 1 12.0    0.027    0.056    0.027    0.056
- cp_cfm_triangular_multiply           9  8.0    0.049    0.054    0.049    0.054
- fm_regularized_metric_inverse        1  9.0    0.000    0.000    0.053    0.053
- cp_fm_power                          1 10.0    0.002    0.002    0.051    0.051
- diagonalize_ks_matrix                1  6.0    0.000    0.000    0.049    0.049
+ CP2K                                 1  1.0    0.005    0.007  219.919  219.919
+ qs_energies                          1  2.0    0.000    0.000  219.599  219.613
+ qs_energies_properties               1  3.0    0.000    0.000  146.518  146.532
+ post_scf_bandstructure               1  4.0    0.000    0.000  146.518  146.532
+ run_gw                               1  5.0    0.000    0.000  145.709  145.722
+ gw_calc_ri_rs_Gamma                  1  6.0    0.000    0.000  138.804  141.399
+ gamma_only_setup                     1  7.0    0.000    0.000  106.186  108.768
+ build_ri_rs_grid_and_Z_lP_gamm       1  8.0    0.000    0.001  105.278  105.278
+ compute_Z_lP_gamma                   1  9.0    0.001    0.002   96.288   96.288
+ copy_Z_lP_to_images                  1 10.0    0.014    0.020   62.949   96.264
+ mp_max_iv                            2 10.0   62.913   96.229   62.913   96.229
+ compute_d_lp                         1 10.0   29.560   93.630   30.399   95.481
+ scf_env_do_scf                       1  3.0    0.000    0.000   70.708   70.708
+ scf_env_do_scf_inner_loop           22  4.0    0.001    0.004   70.708   70.708
+ qs_ks_build_kohn_sham_matrix        23  7.0    0.006    0.007   41.394   41.395
+ qs_ks_update_qs_env                 22  5.0    0.000    0.000   39.915   39.916
+ rebuild_ks_matrix                   22  6.0    0.000    0.000   39.911   39.911
+ qs_rho_update_rho_low               23  5.0    0.000    0.000   29.041   29.041
+ calculate_rho_elec                  23  6.0    0.043    0.044   29.037   29.037
+ sum_up_and_integrate                23  8.0    0.000    0.001   26.725   27.267
+ integrate_v_rspace                  23  9.0    0.001    0.001   26.675   27.216
+ grid_collocate_task_list            23  7.0   25.132   25.927   25.132   25.927
+ grid_integrate_task_list            23 10.0   23.909   24.871   23.909   24.871
+ contract_grid_block_batches         61  8.5    0.001    0.002   16.769   16.791
+ dbcsr_multiply_generic             577 10.7    0.031    0.033   15.226   15.280
+ mp_sum_dm                         1640 11.9    2.461   14.256    2.461   14.256
+ gamma_only_q0_corr_setup             1  7.0    0.000    0.000   13.266   13.268
+ fft_wrap_pw1pw2                    429  9.7    0.011    0.012   12.909   13.006
+ fft_wrap_pw1pw2_250                291 10.8    0.429    0.475   12.591   12.719
+ compute_Sigma_c_and_QP_energie       1  7.0    0.000    0.000   11.272   11.284
+ multiply_cannon                    577 11.7    0.060    0.063   10.803   11.103
+ compute_Sigma_c                      1  8.0    0.001    0.001   10.660   10.660
+ multiply_cannon_loop               577 12.7    0.032    0.034    9.946   10.278
+ q0_corr_build_coulomb_maps           1  8.0    0.001    0.001   10.275   10.275
+ fft3d_ps                           429 11.7    6.389    6.493   10.025   10.225
+ q0_corr_coulomb_at_zero              1  9.0    0.000    0.000   10.188   10.189
+ qs_vxc_create                       23  8.0    0.001    0.001    9.363    9.460
+ xc_vxc_pw_create                    22  9.0    0.151    0.191    9.363    9.460
+ optimize_ri_rs_grid                  1  9.0    0.000    0.000    8.914    8.914
+ multiply_cannon_multrec           2308 13.7    8.224    8.774    8.306    8.852
+ optimize_grid_coordinates            1 10.0    0.712    1.034    8.429    8.429
+ sum_ewald_reciprocal                 1 10.0    8.055    8.363    8.055    8.363
+ ri_rs_fit_error_and_grid_gradi     201 11.0    0.033    0.042    5.899    7.852
+ create_and_init_bs_env_for_gw        1  6.0    0.001    0.002    6.905    7.810
+ contract_grid_block_batches_ou      61  9.5    0.002    0.002    7.055    7.158
+ get_mat_chi_Gamma_tau                1  7.0    0.000    0.001    6.557    6.557
+ contract_grid_block_batches_A       61  9.5    0.002    0.002    4.812    4.915
+ xc_pw_divergence                    22 10.0    0.595    0.599    4.616    4.848
+ xc_rho_set_and_dset_create          22 10.0    0.764    0.824    4.468    4.515
+ contract_grid_block_batches_B       61  9.5    0.002    0.003    4.297    4.391
+ density_rs2pw                       23  7.0    0.001    0.001    3.826    4.354
+ setup_time_and_frequency_minim       1  7.0    0.000    0.000    3.274    4.209
+ build_minimax_time_frequency_g       2  8.0    0.000    0.000    3.274    4.209
+ fit_l_sq_weights                     6  9.0    3.274    4.209    3.274    4.209
+ ri_rs_fit_error_and_grid_gradi     201 12.0    2.288    3.526    2.525    3.932
+ mp_waitall_1                     23932 14.9    2.544    3.590    2.544    3.590
+ mp_mem_node_per_rank_GB              8  9.6    0.002    0.002    0.908    3.490
+ gamma_only_memory_estimate           1  8.0    0.000    0.000    0.905    3.488
+ mp_comm_split_type                   9 10.7    0.905    3.488    0.905    3.488
+ mp_max_i                           912  3.9    1.770    3.289    1.770    3.289
+ transfer_pw2rs                     116 10.6    0.001    0.001    2.422    3.198
+ transfer_pw2rs_250                  47 11.0    1.065    1.155    2.261    3.073
+ ri_rs_fit_error_and_grid_gradi     200 12.0    2.220    3.019    2.220    3.019
+ transfer_rs2pw                     117  8.4    0.002    0.002    2.340    2.866
+ transfer_rs2pw_250                  48  9.9    0.902    0.921    2.201    2.738
+ make_m2s                          1154 11.7    0.014    0.014    2.651    2.719
+ make_images                       1154 12.7    0.171    0.213    2.561    2.615
+ gspace_mixing                       21  5.0    0.040    0.040    2.418    2.419
+ potential_pw2rs                     23 10.0    0.004    0.004    2.338    2.342
+ mp_alltoall_z22v                   429 13.7    1.544    2.328    1.544    2.328
+ x_to_yz                            224 12.9    1.267    1.343    2.068    2.262
+ prepare_gapw_den                    23  8.0    0.000    0.000    2.224    2.252
+ put_rho0_on_grid                    23  9.0    0.043    0.043    2.223    2.251
+ integrate_vhg0_rspace               23  8.0    0.001    0.001    1.397    2.158
+ ri_2c_matrix_gamma                   2  9.0    0.000    0.000    2.016    2.018
+ RI_2c_integral_mat_core              2 10.0    0.001    0.001    1.942    1.943
+ q0_corr_tabulate                     1  8.0    0.152    0.154    1.930    1.932
+ mp_sendrecv_dv                     819 10.4    1.362    1.874    1.362    1.874
+ yz_to_x                            205 12.5    0.810    0.964    1.553    1.858
+ q0_corr_tabulate_remainder_2d        1  9.0    1.722    1.758    1.760    1.761
+ build_2c_integrals                   2 11.0    0.487    0.713    1.429    1.747
+ build_2c_coulomb_matrix_kp           1 10.0    0.000    0.000    1.595    1.655
+ lattice_sum                          1 11.0    0.182    0.202    1.585    1.642
+ mp_alltoall_d11v                  1500 11.7    0.524    1.534    0.524    1.534
+ broyden_mixing                      21  6.0    1.504    1.511    1.513    1.515
+ compute_V_xc                         1  7.0    0.000    0.000    1.491    1.491
+ rs_gather_matrices                  23 10.0    0.001    0.001    0.426    1.435
+ init_scf_run                         1  3.0    0.000    0.000    1.413    1.413
+ scf_env_initial_rho_setup            1  4.0    0.000    0.000    1.407    1.407
+ compute_v_transl                    81 12.0    1.180    1.243    1.338    1.393
+ get_RI_basis                         1  7.0    0.000    0.000    1.310    1.310
+ compute_Minv_Gamma                   1  8.0    0.000    0.000    1.308    1.308
+ ri_rs_fit_error_and_grid_gradi     201 12.0    0.001    0.001    1.114    1.246
+ cholesky_factor_of_ri_rs_fit       201 13.0    0.068    0.098    1.113    1.245
+ make_images_data                  1154 13.7    0.014    0.016    1.120    1.179
+ hybrid_alltoall_any               1167 14.6    0.292    0.906    1.088    1.138
+ compute_d_lp_dgemm                 444 11.0    0.545    1.130    0.545    1.130
+ make_images_pack                  1154 13.7    0.995    1.023    1.000    1.029
+ compute_Sigma_x                      1  7.0    0.000    0.000    1.018    1.021
+ dbcsr_finalize                    2370 11.9    0.015    0.020    0.881    0.972
+ dbcsr_merge_all                   2161 13.1    0.093    0.111    0.855    0.942
+ ab_contract                     349226 12.0    0.720    0.937    0.720    0.937
+ multiply_cannon_metrocomm3        2308 13.7    0.006    0.007    0.606    0.902
+ q0_corr_response                     1  8.0    0.001    0.002    0.882    0.882
+ buffer_matrices_ensure_size       1154 12.7    0.617    0.867    0.617    0.867
+ pw_scatter_p                       224 11.9    0.817    0.860    0.817    0.860
+ mp_sum_l                          2066 11.6    0.576    0.853    0.576    0.853
+ cholesky_factor_of_ri_rs_fit_d     201 14.0    0.782    0.848    0.782    0.848
+ pw_gather_p                        205 11.5    0.767    0.821    0.767    0.821
+ calculate_norms                   3400 13.6    0.717    0.806    0.717    0.806
+ abc_contract_xsmm                 1275 11.0    0.347    0.802    0.347    0.802
+ build_coulomb_matrix_in_ri_bas       1  8.0    0.000    0.000    0.775    0.778
+ mp_allgatherv_dv                   803 12.5    0.279    0.736    0.279    0.736
+ xc_functional_eval                  22 11.0    0.000    0.001    0.703    0.711
+ pbe_lda_eval                        22 12.0    0.703    0.710    0.703    0.710
+ cp_fm_maxabsval                      2 10.0    0.002    0.004    0.321    0.694
+ mp_max_d                            46  8.5    0.322    0.692    0.322    0.692
+ cp_fm_syevd                         27  7.4    0.000    0.000    0.686    0.687
+ cp_fm_syevd_base                    27  8.4    0.685    0.686    0.685    0.686
+ qs_scf_new_mos                      22  5.0    0.001    0.001    0.653    0.653
+ cp_fm_gemm                         444 11.1    0.597    0.614    0.597    0.614
+ parallel_gemm_fm_gemm              441 10.1    0.001    0.001    0.590    0.607
+ eigensolver                         22  6.0    0.001    0.002    0.596    0.599
+ eval_bandstructure_properties        1  5.0    0.000    0.002    0.597    0.599
+ copy_dbcsr_to_fm                   225  9.7    0.009    0.010    0.497    0.589
+ scf_post_calculation_gpw             1  3.0    0.000    0.000    0.589    0.589
+ write_available_results              1  4.0    0.000    0.000    0.589    0.589
+ write_mo_free_results                1  5.0    0.406    0.418    0.588    0.589
+ qp_energies_from_mo_diag             1  8.0    0.000    0.000    0.560    0.563
+ analyt_conti_and_print               2  9.0    0.001    0.004    0.560    0.562
+ dbcsr_complete_redistribute        462 10.8    0.144    0.156    0.476    0.558
+ cp_cfm_heevd                         7  7.4    0.000    0.000    0.555    0.556
+ cp_cfm_heevd_base                    7  8.4    0.555    0.556    0.555    0.556
+ pw_copy_to_array                   205 11.5    0.503    0.529    0.503    0.529
+ mp_sum_iv                          631 11.8    0.427    0.519    0.427    0.519
+ get_W_MIC                            1  7.0    0.000    0.000    0.505    0.506
+ compute_W                            1  8.0    0.000    0.000    0.505    0.506
+ build_phi_on_sphere                  1 10.0    0.368    0.501    0.368    0.501
+ pw_copy                            227 10.3    0.483    0.497    0.483    0.497
+ continuation_pade                  480 10.9    0.003    0.003    0.471    0.485
+ dbcsr_sort_data                   1461 14.9    0.451    0.484    0.451    0.484
+ multiply_cannon_metrocomm4        1731 13.7    0.009    0.010    0.260    0.483
+ mp_irecv_dv                       4847 15.0    0.248    0.471    0.248    0.471
+ extract_masked_blocks              244 10.4    0.372    0.424    0.413    0.463
+ dbcsr_hadamard_product_inplace      91 10.7    0.420    0.459    0.420    0.459
+ compute_W_MIC_Gamma_real             1  9.0    0.001    0.001    0.453    0.455
+ extract_grid_batch                 122  9.5    0.359    0.417    0.394    0.446
+ q0_corr_accumulate_response          1  9.0    0.011    0.014    0.445    0.446
+ SOC_ev                               4  6.0    0.002    0.002    0.440    0.440
+ pw_copy_from_array                 224 11.9    0.341    0.423    0.341    0.423
+ cp_dbcsr_sm_fm_multiply             69 10.0    0.001    0.001    0.409    0.414
+ qp_median_over_windows               2 10.0    0.001    0.001    0.412    0.412
+ rs_grid_zero                        48  9.4    0.384    0.406    0.384    0.406
+ build_com_mom_nl                     1  7.0    0.043    0.048    0.299    0.401
+ pw_axpy                            182  8.5    0.376    0.396    0.376    0.396
+ mp_sum_d                           745  4.4    0.171    0.391    0.171    0.391
+ dbcsr_data_copy_aa2                942 13.5    0.353    0.389    0.353    0.389
+ select_qp_maxz                     480 11.9    0.374    0.385    0.374    0.385
+ dbcsr_copy                        1126 11.2    0.334    0.370    0.343    0.379
+ qs_energies_init_hamiltonians        1  3.0    0.000    0.000    0.371    0.371
+ mp_isendrecv_dv                    812 12.6    0.157    0.364    0.157    0.364
+ build_sap_ints                       1  8.0    0.256    0.357    0.256    0.357
+ pw_poisson_solve                    23  8.0    0.001    0.001    0.351    0.352
+ cp_dbcsr_sm_fm_multiply_core        69 11.0    0.000    0.000    0.327    0.342
+ dbcsr_add_wm_from_matrix           180 11.3    0.054    0.069    0.323    0.334
+ dbcsr_set                          793 11.2    0.001    0.001    0.292    0.321
+ dbcsr_zero                         793 12.2    0.290    0.319    0.290    0.319
+ cholesky_factor_of_ri_rs_fit_d     201 14.0    0.264    0.308    0.264    0.308
+ generate_auto_ri_basis_periodi       1  7.0    0.002    0.002    0.275    0.286
+ solve_Z_lP_of_cluster                1 10.0    0.002    0.003    0.199    0.284
+ mp_bcast_dm                          7 11.1    0.244    0.282    0.244    0.282
+ dbcsr_fill_wm_from_matrix          180 12.3    0.267    0.281    0.268    0.282
+ pw_zero                            156 10.4    0.269    0.282    0.269    0.282
+ solve_D_lp_distributed               1 11.0    0.001    0.001    0.198    0.281
+ q0_corr_response_fm                  1  9.0    0.016    0.018    0.279    0.279
+ dbcsr_add_d                        930 11.0    0.001    0.001    0.235    0.277
+ dbcsr_add_anytype                  930 12.0    0.179    0.236    0.234    0.276
+ build_core_hamiltonian_matrix        1  4.0    0.000    0.000    0.233    0.275
+ compute_int_3c                       4  9.0    0.148    0.151    0.259    0.267
+ select_ri_rs_grid_by_cholesky        1 10.0    0.000    0.000    0.261    0.261
+ select_cholesky_grid_iatom           1 11.0    0.000    0.000    0.242    0.261
+ compute_AA_optimized_RI_basis        1  8.0    0.007    0.009    0.255    0.255
+ factorize_ri_rs_fit_matrix           1 12.0    0.000    0.000    0.170    0.253
+ fft_wrap_pw1pw2_90                  46 10.5    0.013    0.017    0.230    0.253
+ qs_init_subsys                       1  2.0    0.001    0.001    0.238    0.238
+ cp_fm_cholesky_decompose            33  9.9    0.177    0.238    0.177    0.238
+ select_cholesky_grid_points          1 12.0    0.169    0.210    0.211    0.234
+ build_G_ao                         121  8.5    0.001    0.001    0.208    0.231
+ qs_env_setup                         1  3.0    0.000    0.000    0.224    0.230
+ qs_env_rebuild_pw_env                2  3.5    0.000    0.000    0.224    0.230
+ pw_env_rebuild                       1  5.0    0.000    0.000    0.224    0.230
+ parallel_gemm_cfm                   71 10.5    0.000    0.000    0.225    0.229
+ parallel_gemm_cfm_gemm              71 11.5    0.000    0.000    0.225    0.229
+ cp_cfm_gemm                         71 12.5    0.225    0.229    0.225    0.229
+ sigma_mo_diag_at_k                  62 10.0    0.002    0.002    0.226    0.227
+ mp_alltoall_i22                    475 11.8    0.139    0.226    0.139    0.226
+ build_cluster_3c_int                 1 10.0    0.086    0.140    0.223    0.223
+ sigma_mo_diag_add                   30  9.0    0.000    0.000    0.219    0.220
+ build_core_ppnl                      2  6.0    0.189    0.219    0.189    0.219
+ transfer_pw2rs_90                   23 12.0    0.056    0.064    0.131    0.206
+ q0_corr_ao_head_sigma               30  9.0    0.009    0.014    0.180    0.181
+ q0_corr_ao_form_factors              1  8.0    0.000    0.000    0.179    0.179
+ build_exp_abs_z_matrix               1  9.0    0.143    0.173    0.143    0.173
+ dbcsr_special_finalize            1731 13.7    0.005    0.006    0.159    0.169
+ pw_nn_compose_r                     22 11.0    0.083    0.093    0.121    0.169
+ cp_cfm_geeig                         3  7.0    0.000    0.000    0.164    0.166
+ mp_allgather_i34                   577 12.7    0.114    0.166    0.114    0.166
+ G_occ_vir                          121  9.5    0.004    0.004    0.140    0.161
+ make_images_sizes                 1154 13.7    0.001    0.002    0.092    0.155
+ mp_alltoall_i44                   1154 14.7    0.091    0.153    0.091    0.153
+ qs_env_update_s_mstruct              1  4.0    0.000    0.000    0.136    0.153
+ mp_sum_i                             5  7.0    0.097    0.152    0.097    0.152
+ dbcsr_merge_single_wm             1016 14.5    0.026    0.040    0.139    0.148
+ q0_corr_finite_q_head_2d             1  9.0    0.001    0.001    0.147    0.147
+ soc                                  1  5.0    0.000    0.000    0.146    0.146
+ q0_corr_fm_times_rep              1577 11.0    0.087    0.102    0.145    0.146
+ setup_AO_and_RI_basis_set            1  7.0    0.000    0.000    0.141    0.145
+ create_auto_ri_reference_pool        1  8.0    0.002    0.002    0.141    0.145
+ q0_corr_body_cg                     30 10.0    0.003    0.003    0.144    0.144
+ calculate_rho_core                   1  5.0    0.003    0.005    0.127    0.143
+ V_SOC_xyz_from_pseudopotential       1  6.0    0.000    0.000    0.142    0.142
+ dbcsr_scale_anytype               1029 12.8    0.112    0.134    0.113    0.136
+ mp_sum_dm3                           4  9.5    0.067    0.133    0.067    0.133
+ build_berry_moment_matrix            3 10.0    0.000    0.000    0.108    0.132
+ build_exp_ikr_matrix                 3 11.0    0.108    0.132    0.108    0.132
+ copy_fm_to_dbcsr                   265  9.6    0.001    0.001    0.124    0.128
+ transfer_rs2pw_90                   23  9.0    0.060    0.065    0.110    0.127
+ build_core_ppl                       1  5.0    0.096    0.125    0.096    0.125
+ compute_max_radius                   1  6.0    0.117    0.118    0.117    0.118
+ abc_contract                        40 10.0    0.109    0.118    0.109    0.118
+ auto_ri_contract_ri_matrix           3 10.0    0.022    0.028    0.114    0.115
+ dbcsr_weighted_sum_to_fm            30 10.0    0.001    0.001    0.110    0.113
+ cp_fm_copy_general                   8 11.0    0.000    0.000    0.107    0.113
+ pw_grid_create_extended              4  6.0    0.000    0.000    0.105    0.111
+ mp_sum_dv                         1985 12.3    0.078    0.111    0.078    0.111
+ build_lin_mom_matrix                 1  7.0    0.081    0.109    0.081    0.109
+ pw_grid_setup_internal               4  7.0    0.002    0.002    0.102    0.108
+ cp_fm_cholesky_restore              66  7.0    0.101    0.105    0.101    0.105
+ multiply_cannon_multrec_finali     577 14.7    0.001    0.002    0.082    0.104
+ dbcsr_mm_multrec_finalize          577 15.7    0.010    0.012    0.080    0.102
+ pw_multiply_with                    23  9.0    0.097    0.101    0.097    0.101
+ pw_scale                            89  9.5    0.083    0.099    0.083    0.099
+ calculate_hirshfeld_normalizat       1  6.0    0.044    0.061    0.097    0.097
+ multrec_filtering                  425 16.6    0.068    0.089    0.068    0.089
+ dbcsr_iterator_stop               6924 13.0    0.044    0.082    0.047    0.086
+ nevanlinna_create                   60 11.0    0.077    0.081    0.082    0.086
+ fft_wrap_pw1pw2_30                  46 10.5    0.002    0.003    0.062    0.084
+ dbcsr_make_images_dense            282 12.8    0.002    0.003    0.065    0.080
+ build_ri_rs_fit_matrix               1 13.0    0.008    0.016    0.052    0.078
+ dbcsr_make_dense_low               492 13.8    0.003    0.003    0.062    0.077
+ build_ao_values_on_grid_dbcsr        1  9.0    0.063    0.076    0.063    0.076
+ dbcsr_desymmetrize_deep             13  9.5    0.015    0.016    0.055    0.076
+ mp_sendrecv_dm2                     44 12.0    0.038    0.076    0.038    0.076
+ Vh_1c_gg_integrals                  23  8.0    0.000    0.000    0.034    0.075
+ mixing_init                          1  5.0    0.074    0.075    0.075    0.075
+ make_dense_data                    492 14.8    0.054    0.070    0.058    0.073
+ hirshfeld_integration                1  6.0    0.024    0.035    0.072    0.073
+ nevanlinna_create_windows           60 11.0    0.069    0.072    0.069    0.072
+ cp_fm_start_copy_general             8 12.0    0.038    0.042    0.064    0.072
+ pw_grid_sort                         4  8.0    0.042    0.055    0.060    0.072
+ cp_fm_triangular_multiply           30 10.0    0.067    0.071    0.067    0.071
+ pw_integral_ab_c1d_c1d_gs           23  9.0    0.054    0.058    0.063    0.069
+ cp_fm_syrk                          32 10.0    0.067    0.069    0.067    0.069
+ solve_AA_eigenproblem_periodic       4  9.0    0.032    0.055    0.042    0.069
+ create_and_init_bs_env               1  5.0    0.000    0.000    0.065    0.065
+ dbcsr_to_fm_plan_create              7  8.1    0.023    0.026    0.057    0.065
+ build_ri_rs_fit_matrix_dgemm         6 14.0    0.043    0.064    0.043    0.064
+ fm_regularized_metric_inverse        1  9.0    0.000    0.000    0.059    0.059
+ create_qs_kind_set                   1  2.0    0.000    0.000    0.059    0.059
+ read_qs_kind                         2  3.0    0.024    0.025    0.059    0.059
+ copy_dbcsr_to_fm_bc                197 11.1    0.048    0.054    0.049    0.055
+ cp_fm_cholesky_solve                 1 12.0    0.025    0.053    0.025    0.053
+ compute_coulomb_factor_Gamma         1  9.0    0.000    0.000    0.051    0.053
+ dbcsr_create_new                  7395 12.7    0.034    0.036    0.048    0.052
+ mp_alltoall_i                        9  9.6    0.040    0.052    0.040    0.052
+ sigma_mo_diag_setup                  1  8.0    0.000    0.000    0.050    0.050
+ evaluate_cluster_ao_values           1 12.0    0.029    0.050    0.029    0.050
+ lattice_sum_R_to_k                   8 12.0    0.044    0.050    0.044    0.050
+ diagonalize_ks_matrix                1  6.0    0.000    0.000    0.050    0.050
+ multiply_cannon_metrocomm1        2308 13.7    0.004    0.004    0.014    0.050
  cp_fm_geeig_canon                    1  7.0    0.000    0.000    0.049    0.049
- tree_to_linear_d                   477 13.8    0.041    0.049    0.041    0.049
- build_kinetic_matrix_low             1  5.0    0.038    0.047    0.038    0.047
- xc_pw_smooth                        22 10.0    0.000    0.000    0.029    0.045
- dbcsr_maxabs                         1  8.0    0.000    0.000    0.019    0.043
- cp_fm_finish_copy_general            8 12.0    0.029    0.031    0.041    0.042
- calculate_dm_sparse                 22  6.0    0.000    0.000    0.039    0.041
- parser_read_line                 11795  4.0    0.002    0.002    0.039    0.040
- cp_dbcsr_plus_fm_fm_t               22  7.0    0.000    0.000    0.037    0.040
- parser_read_line_low                14  5.0    0.003    0.017    0.037    0.037
- check_for_restart_files              1  7.0    0.034    0.037    0.034    0.037
- project_soc                          2  6.0    0.001    0.001    0.037    0.037
- broadcast_input_information         14  6.0    0.006    0.007    0.033    0.036
+ tree_to_linear_d                   476 13.8    0.043    0.049    0.043    0.049
+ collect_used_col_blocks             92  9.7    0.002    0.002    0.032    0.049
+ build_kinetic_matrix_low             1  5.0    0.036    0.047    0.036    0.047
+ cp_fm_power                          1 10.0    0.002    0.002    0.046    0.046
+ build_overlap_matrix_low             1  5.0    0.035    0.046    0.036    0.046
+ cp_fm_finish_copy_general            8 12.0    0.031    0.034    0.042    0.045
+ calculate_dm_sparse                 22  6.0    0.000    0.000    0.042    0.043
+ cp_dbcsr_plus_fm_fm_t               22  7.0    0.000    0.000    0.041    0.042
  mp_isend_dv                       4714 15.0    0.034    0.036    0.034    0.036
- cp_fm_transpose                     36 10.2    0.029    0.033    0.029    0.033
- transfer_pw2rs_30                   26 11.9    0.013    0.014    0.025    0.032
- cfm_ikp_from_fm_Gamma               76 10.2    0.001    0.002    0.025    0.031
- compute_B_ij_AA_kaveraged            4  9.0    0.015    0.024    0.019    0.031
- cp_fm_uplo_to_full                  53  8.8    0.025    0.030    0.025    0.030
- dbcsr_reserve_blocks               292 12.2    0.024    0.030    0.025    0.030
- fm_gamma_to_kp                      76 11.2    0.023    0.030    0.023    0.030
- cp_cfm_cholesky_decompose            5  7.6    0.026    0.029    0.026    0.029
- dbcsr_destroy                     7291 11.7    0.016    0.017    0.026    0.027
- get_sigma_c_newton                 480 11.9    0.012    0.026    0.012    0.026
- dbcsr_reserve_all_blocks           268 11.6    0.001    0.001    0.020    0.025
+ parser_read_line                 11795  4.0    0.002    0.002    0.035    0.035
+ compute_B_ij_AA_kaveraged            4  9.0    0.016    0.026    0.021    0.034
+ check_for_restart_files              1  7.0    0.032    0.033    0.032    0.033
+ parser_read_line_low                14  5.0    0.003    0.013    0.033    0.033
+ pw_grid_remap                        4  8.0    0.001    0.001    0.020    0.032
+ broadcast_input_information         14  6.0    0.009    0.010    0.029    0.031
+ mp_sum_im3                           5  9.0    0.019    0.031    0.019    0.031
+ cfm_ikp_from_fm_Gamma               76 10.2    0.001    0.002    0.023    0.030
+ xc_pw_smooth                        22 10.0    0.000    0.000    0.019    0.030
+ cp_fm_transpose                     36 10.2    0.026    0.029    0.026    0.029
+ fm_gamma_to_kp                      76 11.2    0.022    0.028    0.022    0.028
+ AA_density_matrices_gamma           27  8.0    0.002    0.003    0.017    0.028
+ project_soc                          2  6.0    0.001    0.001    0.028    0.028
+ cp_fm_uplo_to_full                  53  8.8    0.023    0.028    0.023    0.028
+ transfer_pw2rs_30                   23 12.0    0.012    0.013    0.023    0.028
+ dbcsr_destroy                     7289 11.7    0.016    0.018    0.026    0.027
+ cp_cfm_cholesky_decompose            5  7.6    0.025    0.027    0.025    0.027
+ dbcsr_reserve_blocks               291 12.3    0.024    0.026    0.024    0.026
+ sort_shells                          4  9.0    0.018    0.026    0.018    0.026
+ mp_sum_root_rm                      27  9.0    0.016    0.026    0.016    0.026
+ diamat_all                          18 10.2    0.019    0.025    0.019    0.025
  transfer_rs2pw_30                   23  9.0    0.012    0.013    0.022    0.025
  dbcsr_mm_multrec_init              577 12.7    0.002    0.002    0.022    0.024
- AA_density_matrices_gamma           27  8.0    0.002    0.003    0.016    0.024
- dbcsr_sort_indices                3555 14.5    0.022    0.024    0.022    0.024
- copy_fm_to_dbcsr_bc                265 10.6    0.009    0.011    0.018    0.023
- print_matrix_occupation              5  8.6    0.000    0.001    0.015    0.023
- diamat_all                          18 10.2    0.017    0.023    0.017    0.023
- evaluate_cluster_ao_values           1 12.0    0.021    0.023    0.021    0.023
- dbcsr_data_release               37144 13.6    0.022    0.023    0.022    0.023
- dbcsr_mm_csr_init                  577 13.7    0.010    0.012    0.020    0.022
- mp_sum_root_rm                      27  9.0    0.014    0.022    0.014    0.022
- scatter_Z_lP_blocks                  1 10.0    0.005    0.006    0.012    0.021
- calculate_first_density_matrix       1  5.0    0.001    0.001    0.021    0.021
- mp_bcast_i_src                      56  7.0    0.016    0.021    0.016    0.021
- topology_control                     1  2.0    0.005    0.006    0.020    0.021
+ dbcsr_data_release               37125 13.6    0.021    0.024    0.021    0.024
+ dbcsr_sort_indices                3553 14.5    0.021    0.024    0.021    0.024
+ copy_fm_to_dbcsr_bc                265 10.6    0.009    0.011    0.019    0.023
+ init_rho_atom                        1  3.0    0.000    0.000    0.010    0.022
+ mp_cart_create                     211 12.0    0.018    0.022    0.018    0.022
+ dbcsr_reserve_all_blocks           268 11.6    0.001    0.001    0.020    0.022
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 2
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-30 09:39:53.666
-                                           /94_auto_ri_all_electron/gapw_slab/G0
-                                           W0/3x3_GAPW_gslab_1.5
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-30 11:32:06.873
+                                           /100_pr7550_gpw_gapw/runs/final/G0W0_
+                                           3x3_GAPW_1.5
